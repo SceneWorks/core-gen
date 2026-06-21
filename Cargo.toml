@@ -1,0 +1,10 @@
+[package]
+name = "core-gen"
+version = "0.0.0"
+edition = "2021"
+description = "Reserved — backend-neutral contract + host policy for an on-device generative-media (image/video) engine (placeholder; work in progress)."
+license = "Apache-2.0"
+repository = "https://github.com/SceneWorks/core-gen"
+readme = "README.md"
+
+[dependencies]
